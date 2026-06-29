@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe Music</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<aside class="sidebar">
+
+    <div class="logo">
+        <i class="fa-solid fa-headphones"></i>
+        <h2>Vibe Music</h2>
+    </div>
+
+    <nav>
+        <ul>
+            <li class="active">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </li>
+
+            <li>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                Search
+            </li>
+
+            <li>
+                <i class="fa-solid fa-book"></i>
+                Your Library
+            </li>
+
+            <li>
+                <i class="fa-solid fa-plus"></i>
+                Create Playlist
+            </li>
+
+            <li>
+                <i class="fa-solid fa-heart"></i>
+                Liked Songs
+            </li>
+        </ul>
+    </nav>
+
+</aside>
+
+
+<!-- Main Area -->
+<main class="main-content">
+
+<!-- Top Bar -->
+<header class="top-bar">
+
+<input 
+type="text"
+id="search"
+placeholder="Search songs, artists, albums">
+
+<div class="profile">
+<i class="fa-solid fa-user"></i>
+</div>
+
+</header>
+
+
+<!-- Featured -->
+<section>
+
+<h2>Featured Playlists</h2>
+
+<div class="card-container">
+
+
+<div class="card">
+<img src="precfect.jpg">
+
+<div class="overlay">
+<button class="play-btn">
+<i class="fa-solid fa-play"></i>
+</button>
+</div>
+
+<h3>Perfect</h3>
+
+<p>Ed Sheeran Love Hits</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="ani.jpeg">
+
+<div class="overlay">
+<button class="play-btn">
+<i class="fa-solid fa-play"></i>
+</button>
+</div>
+
+<h3>Tamil Beats</h3>
+
+<p>Anirudh Collection</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="ar.jpg">
+
+<div class="overlay">
+<button class="play-btn">
+<i class="fa-solid fa-play"></i>
+</button>
+</div>
+
+<h3>Melody</h3>
+
+<p>A.R Rahman Classics</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- Trending Songs -->
+
+<section>
+
+<h2>Trending Songs</h2>
+
+
+<div class="song-list">
+
+
+<div class="song">
+
+<img src="Arabic-Kuthu.jpg">
+
+<div>
+<h4>Arabic Kuthu</h4>
+<p>Anirudh Ravichander</p>
+</div>
+
+<button>
+<i class="fa-solid fa-play"></i>
+</button>
+
+</div>
+
+
+
+<div class="song">
+
+<img src="sama.jpeg">
+
+<div>
+<h4>Samajavaragamana</h4>
+<p>Telugu Hits</p>
+</div>
+
+<button>
+<i class="fa-solid fa-play"></i>
+</button>
+
+</div>
+
+
+<div class="song">
+
+<img src="precfect.jpg">
+
+<div>
+<h4>Perfect</h4>
+<p>Ed Sheeran</p>
+</div>
+
+<button>
+<i class="fa-solid fa-play"></i>
+</button>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- Popular Artists -->
+
+<section>
+
+<h2>Popular Artists</h2>
+
+
+<div class="artist-container">
+
+
+<div class="artist">
+
+<img src="Sid-Sriram-Swag.jpg">
+
+<h4>Sid Sriram</h4>
+
+</div>
+
+
+
+<div class="artist">
+
+<img src="u1.jpeg">
+
+<h4>Yuvan Shankar Raja</h4>
+
+</div>
+
+
+<div class="artist">
+
+<img src="the weeknd.webp">
+
+<h4>The Weeknd</h4>
+
+</div>
+
+
+
+<div class="artist">
+
+<img src="imagine dragons.jpeg">
+
+<h4>Imagine Dragons</h4>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+</main>
+
+
+
+<!-- Bottom Music Player -->
+
+<footer class="music-player">
+
+
+<div class="left-player">
+
+<img 
+src="precfect.jpg"
+id="cover">
+
+<div>
+
+<h4 id="song-title">
+Perfect
+</h4>
+
+<p id="artist-name">
+Ed Sheeran
+</p>
+
+</div>
+
+<i class="fa-solid fa-heart"></i>
+
+</div>
+
+
+
+<div class="center-player">
+
+
+<div class="controls">
+
+<button id="shuffle">
+<i class="fa-solid fa-shuffle"></i>
+</button>
+
+
+<button id="prev">
+<i class="fa-solid fa-backward"></i>
+</button>
+
+
+<button id="play">
+<i class="fa-solid fa-play"></i>
+</button>
+
+
+<button id="next">
+<i class="fa-solid fa-forward"></i>
+</button>
+
+
+<button id="repeat">
+<i class="fa-solid fa-repeat"></i>
+</button>
+
+
+</div>
+
+
+<div class="progress">
+
+<span id="current-time">
+0:00
+</span>
+
+
+<input 
+type="range"
+id="progress-bar"
+value="0">
+
+
+<span id="duration">
+3:45
+</span>
+
+</div>
+
+</div>
+
+
+
+<div class="right-player">
+
+<i class="fa-solid fa-volume-high"></i>
+
+<input 
+type="range"
+id="volume"
+value="100">
+
+</div>
+
+
+</footer>
+
+
+<!-- Audio -->
+
+<audio id="audio">
+
+<source 
+src="Edd Sheeran.mp3"
+type="audio/mp3">
+
+</audio>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
